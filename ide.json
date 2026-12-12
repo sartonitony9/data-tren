@@ -1,18 +1,50 @@
 [
   {
-    "nama": "CONTOH: isi dengan nama ide dari riset Anda",
+    "nama": "Template Canva media sosial untuk satu niche UMKM",
     "kategori": "Online",
-    "sumber": "Isi nama situs sumber",
-    "tanggal": "Isi tanggal riset",
+    "sumber": "Keeper/Semrush (Okt 2026); AliDropship (Nov 2026); RCTI+ (23 Jun 2026)",
+    "tanggal": "12 Des 2026",
+    "skor": {
+      "Daya beli": 3,
+      "Aturan": 3,
+      "Platform": 4,
+      "Pesaing": 2,
+      "Modal": 5,
+      "Bisa berulang": 5,
+      "Waktu buat": 4
+    },
+    "catatan": "Tren AS: pencarian template Canva naik. Versi Indonesia: pilih satu niche (misal warung kopi), bahasa santai, ukuran Instagram/TikTok. Langkah pertama: buat 5 desain contoh, tunjukkan ke 5 pemilik usaha. Risiko: pesaing banyak, cek lisensi Canva, font, dan gambar. Skor adalah penilaian saya, bukan data."
+  },
+  {
+    "nama": "Spreadsheet pencatatan keuangan usaha kecil (Google Sheets)",
+    "kategori": "Online",
+    "sumber": "AliDropship (Nov 2026); Keeper/Semrush (Okt 2026)",
+    "tanggal": "12 Des 2026",
     "skor": {
       "Daya beli": 3,
       "Aturan": 4,
       "Platform": 4,
       "Pesaing": 3,
       "Modal": 5,
-      "Bisa berulang": 4,
+      "Bisa berulang": 5,
       "Waktu buat": 3
     },
-    "catatan": "Contoh saja."
+    "catatan": "Tren AS: template spreadsheet dicari. Versi Indonesia: buku kas sederhana pedagang online, istilah Indonesia. Alat catat saja, bukan nasihat pajak. Langkah pertama: buat 1 lembar sederhana, minta 3 penjual mencoba. Risiko: rumus salah merugikan pembeli. Skor adalah penilaian saya."
+  },
+  {
+    "nama": "E-book mini untuk satu masalah spesifik",
+    "kategori": "Online",
+    "sumber": "Inkfluence AI (13 dan 29 Nov 2026, sumber berkepentingan)",
+    "tanggal": "12 Des 2026",
+    "skor": {
+      "Daya beli": 3,
+      "Aturan": 4,
+      "Platform": 4,
+      "Pesaing": 2,
+      "Modal": 5,
+      "Bisa berulang": 5,
+      "Waktu buat": 3
+    },
+    "catatan": "Populer tapi bukan naik tajam. Versi Indonesia: panduan praktis untuk satu masalah nyata. Langkah pertama: catat 5 masalah yang sering ditanyakan penjual pemula, pilih satu. Risiko: topik terlalu umum, klaim berlebihan. Skor adalah penilaian saya."
   }
 ]
