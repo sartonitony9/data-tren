@@ -1,0 +1,18 @@
+[
+  {
+    "nama": "CONTOH: isi dengan nama ide dari riset Anda",
+    "kategori": "Online",
+    "sumber": "Isi nama situs sumber",
+    "tanggal": "Isi tanggal riset",
+    "skor": {
+      "Daya beli": 3,
+      "Aturan": 4,
+      "Platform": 4,
+      "Pesaing": 3,
+      "Modal": 5,
+      "Bisa berulang": 4,
+      "Waktu buat": 3
+    },
+    "catatan": "Contoh saja."
+  }
+]
